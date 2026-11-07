@@ -1,0 +1,6 @@
+<article class="user-card" [class.inactive]="!user.active">
+  <span class="avatar" data-cy="initials">{{ initials }}</span>
+  <h3 data-cy="name">{{ user.name }}</h3>
+  <p data-cy="email">{{ user.email }}</p>
+  <button type="button" data-cy="select" [disabled]="!user.active" (click)="select()">Choisir</button>
+</article>

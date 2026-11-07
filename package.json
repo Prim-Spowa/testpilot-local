@@ -1,0 +1,41 @@
+{
+  "name": "testpilot-local",
+  "version": "0.1.0",
+  "description": "CLI qui génère et répare des tests Jasmine, Cypress et JUnit 5 avec un modèle de langage local (Ollama).",
+  "type": "module",
+  "bin": {
+    "testpilot": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "ollama",
+    "llm",
+    "testing",
+    "angular",
+    "jasmine",
+    "cypress",
+    "spring-boot",
+    "junit"
+  ],
+  "author": "Ali Guicheri",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

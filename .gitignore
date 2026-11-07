@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.testpilot/
+*.log
+.DS_Store
