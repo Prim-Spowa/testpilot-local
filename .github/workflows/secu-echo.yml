@@ -1,0 +1,23 @@
+# Contrôle de sécurité Secu-Echo — https://github.com/Prim-Spowa/Secu-Echo
+name: Secu-Echo
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  secu-echo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # nécessaire pour analyser l'historique git
+      - uses: Prim-Spowa/Secu-Echo@e6f4d69b5e8ff7e2de0910a9aa9b5fed5fa350b4 # 1.0.0
+        with:
+          # Optionnel : jeton personnel (droits repo + workflow) pour le contrôle complet
+          # des réglages et les PR de correction. Créez le secret SECU_ECHO_TOKEN pour l'activer.
+          admin-token: ${{ secrets.SECU_ECHO_TOKEN }}
